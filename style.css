@@ -66,7 +66,7 @@ body div div h2 {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 20vh;
+    min-height: 40vh;
 }
 
 .centered-box {
@@ -78,7 +78,8 @@ body div div h2 {
 
 /* Styling for a single-line text input */
 body div div input[type="text"],
-body div div input[type="password"]
+body div div input[type="password"],
+body div div input[type="submit"]
  {
     width: 300px;
     padding: 10px;
@@ -86,6 +87,7 @@ body div div input[type="password"]
     border-radius: 5px;
     font-size: 16px;
     outline: none; /* Removes the default outline on focus */
+    margin-left: 25px;
 }
 
 body div div input:focus {
@@ -94,7 +96,11 @@ body div div input:focus {
 }
 
 body div div label {
+    margin-top: 30px;
     display: block;
-    margin-bottom: 10px;
+    justify-content: center;
+    margin-bottom: 5px;
     font-weight: bold;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
